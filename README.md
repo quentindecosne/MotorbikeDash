@@ -90,5 +90,12 @@ src/
 
 ## Roadmap
 
-Phase 1 (display + UI + mock data) ✅ · then temperature sensors · dual BLE TPMS ·
-BLE OBD · GPS · SD logging · settings/touch · Wi-Fi config · LTE · OTA + cloud.
+Phase 1 (display + UI + mock data) ✅ · 
+then temperature sensors · dual BLE TPMS ·
+BLE OBD · 
+GPS · 
+SD logging · 
+settings/touch · 
+Wi-Fi config · 
+LTE · 
+OTA + cloud.
